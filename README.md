@@ -40,4 +40,4 @@ The system is a decision-support tool, not an emergency response system. Predict
 
 Author
 
-Shahad Hussain Al-Shaibani
+Shahad Al-Shaibani
