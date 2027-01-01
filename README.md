@@ -95,5 +95,3 @@ How to Run
 Author
 
 Shahad Al-Shaibani
-
-Deep Learning Mini-Project | 2026
